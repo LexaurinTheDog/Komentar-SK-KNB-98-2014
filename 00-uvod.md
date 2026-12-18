@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 98/2014 Z. z. o krátkodobom nájme bytu
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 260/2026 Z. z.; komentované znenie je účinné do 30. 6. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 > **Téma:** Zákon č. 98/2014 Z. z. zaviedol do slovenského práva osobitný typ nájmu bytu — **krátkodobý nájom bytu**. Ide o nájom na dobu určitú založený písomnou zmluvou s povinným obsahom, ktorý môže trvať najviac šesť rokov a na ktorý sa Občiansky zákonník použije len subsidiárne a s rozsiahlymi výnimkami. Cieľom úpravy je poskytnúť prenajímateľom na súkromnom trhu predvídateľný a rýchlo ukončiteľný nájomný vzťah, pri zachovaní základných ochranných pravidiel v prospech nájomcu.
 
 ## O tomto komentári

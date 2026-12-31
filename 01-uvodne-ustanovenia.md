@@ -26,6 +26,19 @@ Spoločným menovateľom výnimiek je skutočnosť, že ide o byty, pri ktorých
 
 Príklad: Mestská časť chce prenajať svoj byt na dva roky a uzavrieť zmluvu „podľa zákona o krátkodobom nájme bytu“. Vzhľadom na § 1 ods. 2 sa zákon na takýto nájom nepoužije a vzťah sa bude spravovať všeobecnou úpravou nájmu bytu v Občianskom zákonníku, bez ohľadu na označenie zmluvy.
 
+
+<a name="jud-sk-1d5f152b7114b964e869"></a>
+
+**Judikatúra — § 1**
+
+[Okresný súd Zvolen · 17C/100/2016 · 2017-04-04 · ECLI:SK:OSZV:2017:6716205191.5](judikatura/4a6f5243b18310c2a08ee518.md)
+
+**Relevantné odôvodnenie**
+
+> V tejto súvislosti súd poukazuje na ustanovenie § 1 ods. 2 Zákona č. 98/2014 Z.z. o krátkodobom nájme bytu, kde sa uvádza, že tento zákon sa nevzťahuje na nájomné pomery v družstevných bytoch.
+
+**Význam pre ustanovenie** — Pri posudzovaní nájmu súd upozornil na vylúčenie nájomných pomerov v družstevných bytoch podľa § 1 ods. 2.
+
 ### § 2
 
 **Znenie predpisu:**
